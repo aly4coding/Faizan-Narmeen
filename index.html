@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Faizan &amp; Narmeen — Our Story</title>
+  <style>
+    :root {
+      --bg: #120d10;
+      --card: #1d1419;
+      --ink: #f8f2f4;
+      --muted: #cbb9c0;
+      --accent: #e5989b;
+      --gold: #f2d0a9;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background: radial-gradient(circle at top, #2a1820, var(--bg) 65%);
+      color: var(--ink);
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 24px 16px 112px;
+    }
+    .hero, .chapter, .letter, footer {
+      background: var(--card);
+      border: 1px solid rgba(242, 208, 169, 0.16);
+      border-radius: 20px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .hero { text-align: center; padding: 34px 22px; }
+    .badge {
+      display: inline-block;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 8px; font-size: clamp(1.9rem, 6vw, 2.9rem); font-weight: 500; }
+    h2 { margin: 4px 0 10px; font-size: 1.45rem; font-weight: 500; color: var(--gold); }
+    .dates {
+      color: var(--accent);
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.95rem;
+    }
+    .label {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .photo-box { margin: 12px 0; }
+    img {
+      display: block;
+      width: 100%;
+      max-height: 440px;
+      object-fit: cover;
+      border-radius: 14px;
+      background: #2b1d24;
+    }
+    .img-fallback {
+      display: none;
+      padding: 18px;
+      border-radius: 14px;
+      border: 1px dashed rgba(242, 208, 169, 0.35);
+      color: var(--muted);
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.85rem;
+      text-align: center;
+    }
+    .photo-box.missing img { display: none; }
+    .photo-box.missing .img-fallback { display: block; }
+    .caption { font-size: 0.92rem; color: var(--muted); font-style: italic; }
+    .letter p { margin: 0 0 14px; }
+    .sign { margin-top: 18px; color: var(--gold); }
+    footer { text-align: center; }
+    .magic-bar {
+      position: fixed;
+      left: 50%;
+      bottom: calc(14px + env(safe-area-inset-bottom));
+      transform: translateX(-50%);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      z-index: 30;
+      max-width: calc(100vw - 24px);
+    }
+    button, .top-btn {
+      border: 0;
+      border-radius: 999px;
+      padding: 12px 18px;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.9rem;
+      cursor: pointer;
+      background: var(--gold);
+      color: #1b1116;
+      font-weight: 600;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .audio-status {
+      margin-top: 8px;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.82rem;
+      color: var(--gold);
+      min-height: 1.2em;
+    }
+    .yt-note {
+      margin-top: 12px;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .yt-note a { color: var(--gold); }
+    body.sparkle .hero,
+    body.sparkle .chapter,
+    body.sparkle .letter,
+    body.sparkle footer {
+      border-color: rgba(242, 208, 169, 0.55);
+      box-shadow: 0 0 26px rgba(229, 152, 155, 0.16);
+      transition: box-shadow 0.4s ease, border-color 0.4s ease;
+    }
+  </style>
+</head>
+<body id="top">
+  <main class="wrap">
+    <section class="hero">
+      <div class="badge">Celebrating One Year of Baat Pakki</div>
+      <h1>Faizan &amp; Narmeen — Our Story</h1>
+      <div class="dates">20 &bull; 12 &bull; 2025 &rarr; 20 &bull; 12 &bull; 2026</div>
+      <div class="photo-box">
+        <img src="hero.jpg" alt="Faizan and Narmeen anniversary hero photo" />
+        <div class="img-fallback">Upload <strong>hero.jpg</strong> in the same folder as index.html</div>
+      </div>
+    </section>
+
+    <section class="chapter">
+      <div class="label">Where it all began</div>
+      <h2>School Days &amp; First Memories</h2>
+      <div class="photo-box">
+        <img src="school.jpg" alt="Faizan and Narmeen hangout memory" />
+        <div class="img-fallback">Upload <strong>school.jpg</strong> in the same folder as index.html</div>
+      </div>
+      <p class="caption">Long before the world knew our story, we were just two kids in the same school hallways.</p>
+      <p>We didn&rsquo;t meet as strangers at a formal gathering&mdash;we grew up watching each other become who we are today. From shared classrooms, recess laughter, and innocent school-day glances, to realizing years later that the person who knew your youngest self was the exact person meant for your future.</p>
+    </section>
+
+    <section class="chapter">
+      <div class="label">Growing up together</div>
+      <h2>From Classmates to Forever</h2>
+      <div class="photo-box">
+        <img src="journey.jpg" alt="Faizan and Narmeen journey memories" />
+        <div class="img-fallback">Upload <strong>journey.jpg</strong> in the same folder as index.html</div>
+      </div>
+      <p class="caption">Years of friendship, silent prayers, and choosing each other through every season.</p>
+      <p>School ended, life moved forward, and things changed&mdash;except the bond we carried. Somehow, every road, every conversation, and every prayer led us right back to where we belonged: side by side.</p>
+    </section>
+
+    <section class="chapter">
+      <div class="label">20 December 2025</div>
+      <h2>Our Baat Pakki</h2>
+      <div class="photo-box">
+        <img src="baatpakki.jpg" alt="Faizan and Narmeen Baat Pakki celebration" />
+        <div class="img-fallback">Upload <strong>baatpakki.jpg</strong> in the same folder as index.html</div>
+      </div>
+      <p class="caption">Two families, one blessing, and a lifetime of prayers answered.</p>
+      <p>On 20 December 2025, what started in our hearts during school days became a promise blessed by our families. It wasn&rsquo;t just a date on the calendar&mdash;it was the day our childhood story turned into our forever.</p>
+    </section>
+
+    <section class="letter">
+      <div class="label">Chapter 4 &bull; A Promise</div>
+      <h2>A letter from Faizan to Narmeen</h2>
+      <p><strong>My Narmeen,</strong></p>
+      <p>Sometimes I still smile thinking about how far we&rsquo;ve come&mdash;from those early school days, never imagining that the girl I knew back then would one day become the person my whole future revolves around.</p>
+      <p>We&rsquo;ve known each other through so many versions of ourselves. From carefree school mornings and silly moments to growing up, figuring out life, and learning what real loyalty looks like&mdash;you&rsquo;ve been the calm in my chaos and the warmest part of my story.</p>
+      <p>On <strong>20 December 2025</strong>, our families sat together and made it official. Our Baat Pakki wasn&rsquo;t just a ceremony; it was the day every quiet prayer felt answered.</p>
+      <p>One year later, on <strong>20 December 2026</strong>, my heart feels even more certain than it did that day. I can&rsquo;t promise life will always be effortless, but I can promise you this: I will stand beside you, protect your peace, celebrate your wins, and remind you every single day how deeply you are valued.</p>
+      <p>From school benches to building a home together&mdash;if I had to do it all over again, I&rsquo;d still find you, still wait for you, and still choose you every single time.</p>
+      <p class="sign">Happy 1st Baat Pakki Anniversary, Narmeen.<br /><strong>Forever yours, Faizan &hearts;</strong></p>
+    </section>
+
+    <footer>
+      <div class="dates">20.12.2025 &rarr; 20.12.2026</div>
+      <p class="caption">&ldquo;From early school days to a lifetime blessed by our families&mdash;our best chapters are still ahead.&rdquo;</p>
+      <p><strong>Happy First Baat Pakki Anniversary, Narmeen. &hearts;</strong></p>
+      <div class="label">MADE WITH LOVE BY FAIZAN &middot; FOR NARMEEN</div>
+      <div id="audioStatus" class="audio-status" aria-live="polite"></div>
+      <p class="yt-note">Song reference: <a href="https://youtu.be/0-MIFjxPuFg?si=1RGU4s2_yWpE934Z" target="_blank" rel="noopener noreferrer">Alfaaz X Tum Jo Aaye &mdash; DJ Rink &amp; DJ Ayush J</a></p>
+    </footer>
+  </main>
+
+  <div class="magic-bar">
+    <button id="magicBtn" type="button">Tap to Make it more Magical</button>
+    <a class="top-btn" href="#top" aria-label="Back to top">&uarr;</a>
+  </div>
+
+  <audio id="bgSong" src="song.mp3" preload="metadata" loop></audio>
+  <script>
+    document.querySelectorAll(".photo-box img").forEach((img) => {
+      img.addEventListener("error", () => {
+        img.parentElement.classList.add("missing");
+      });
+    });
+
+    const btn = document.getElementById("magicBtn");
+    const audio = document.getElementById("bgSong");
+    const status = document.getElementById("audioStatus");
+    let playing = false;
+
+    btn.addEventListener("click", async () => {
+      document.body.classList.add("sparkle");
+      if (!playing) {
+        try {
+          await audio.play();
+          playing = true;
+          btn.textContent = "Pause Music";
+          status.textContent = "Playing song.mp3";
+        } catch (_) {
+          btn.textContent = "Tap to Make it more Magical";
+          status.textContent = "Add song.mp3 to your GitHub repo to enable music.";
+        }
+      } else {
+        audio.pause();
+        playing = false;
+        btn.textContent = "Tap to Make it more Magical";
+        status.textContent = "Music paused";
+      }
+    });
+  </script>
+</body>
+</html>
